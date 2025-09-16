@@ -1,0 +1,23 @@
+# Security: Deny direct access to uploaded files
+# All document access must go through company_document_download.php
+
+<FilesMatch "\.(pdf|PDF)$">
+    Order Deny,Allow
+    Deny from all
+</FilesMatch>
+
+# Allow access to subdirectories (but files within them are still protected by FilesMatch)
+<FilesMatch "^$">
+    Order Allow,Deny
+    Allow from all
+</FilesMatch>
+
+# Prevent directory listing
+Options -Indexes
+
+# Additional security headers
+<IfModule mod_headers.c>
+    Header always set X-Content-Type-Options nosniff
+    Header always set X-Frame-Options DENY
+    Header always set X-XSS-Protection "1; mode=block"
+</IfModule>

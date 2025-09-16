@@ -1,0 +1,27 @@
+
+CREATE TABLE IF NOT EXISTS form_version_logs (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    user_id INT NOT NULL,
+    action_type ENUM('CREATE', 'UPDATE', 'DELETE', 'VIEW', 'SUBMIT', 'CANCEL') NOT NULL,
+    page_name VARCHAR(255) NOT NULL,
+    form_name VARCHAR(255) NOT NULL,
+    record_id INT NULL,
+    field_name VARCHAR(255) NULL,
+    old_value TEXT NULL,
+    new_value TEXT NULL,
+    old_values_json JSON NULL,
+    new_values_json JSON NULL,
+    ip_address VARCHAR(45) NOT NULL,
+    user_agent TEXT NULL,
+    session_id VARCHAR(255) NULL,
+    timestamp DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP,
+    additional_data JSON NULL,
+    INDEX idx_user_id (user_id),
+    INDEX idx_action_type (action_type),
+    INDEX idx_page_name (page_name),
+    INDEX idx_form_name (form_name),
+    INDEX idx_record_id (record_id),
+    INDEX idx_timestamp (timestamp),
+    INDEX idx_user_action (user_id, action_type),
+    INDEX idx_page_action (page_name, action_type)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;

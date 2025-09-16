@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Help Shine Test</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+    <link rel="stylesheet" href="assets/css/palette.css">
+</head>
+<body>
+    <div class="container mt-5">
+        <h1>Help Icon Shine Test</h1>
+        <p>Open browser console and run these commands:</p>
+        <ul>
+            <li><code>triggerHelpShine()</code> - Manual trigger</li>
+            <li><code>debugHelpShine()</code> - Debug info</li>
+            <li><code>resetHelpShine()</code> - Reset timer</li>
+        </ul>
+
+        <div class="navbar mt-4">
+            <div class="nav-item me-3" id="help-icon-container">
+                <a href="#" class="btn btn-outline-light btn-sm">
+                    <i class="fa-solid fa-question-circle" aria-hidden="true"></i>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <script>
+    // Help Icon Shine Effect Management (same as header.php)
+    document.addEventListener('DOMContentLoaded', function() {
+        initializeHelpShine();
+    });
+
+    function initializeHelpShine() {
+        const helpContainer = document.getElementById('help-icon-container');
+        if (!helpContainer) return;
+
+        console.log('Help shine initialized');
+
+        // Set up 5-minute auto-show timer
+        setupAutoShineTimer();
+
+        // Check if we should show based on localStorage timing
+        checkLocalStorageTiming();
+    }
+
+    function triggerHelpShine() {
+        const helpContainer = document.getElementById('help-icon-container');
+        if (!helpContainer) {
+            console.log('Help shine: Container not found');
+            return;
+        }
+
+        console.log('Help shine: Triggering shine effect');
+
+        // Add shine class
+        helpContainer.classList.add('help-icon-shine');
+
+        // Update localStorage timestamp
+        localStorage.setItem('help_shine_last_shown', Date.now().toString());
+
+        // Remove shine class after animation completes
+        setTimeout(function() {
+            helpContainer.classList.remove('help-icon-shine');
+            console.log('Help shine: Animation completed');
+        }, 4000); // 4 seconds to match CSS animation
+    }
+
+    function setupAutoShineTimer() {
+        // Check every minute for the 5-minute timer
+        setInterval(function() {
+            const lastShown = localStorage.getItem('help_shine_last_shown');
+            if (lastShown) {
+                const timeSinceLastShow = Date.now() - parseInt(lastShown);
+                const fiveMinutes = 5 * 60 * 1000; // 5 minutes in milliseconds
+
+                if (timeSinceLastShow >= fiveMinutes) {
+                    console.log('Help shine: Auto-triggering after 5 minutes');
+                    triggerHelpShine();
+                }
+            } else {
+                // First time ever - show immediately
+                console.log('Help shine: First time - showing immediately');
+                triggerHelpShine();
+            }
+        }, 60000); // Check every minute
+    }
+
+    function checkLocalStorageTiming() {
+        const lastShown = localStorage.getItem('help_shine_last_shown');
+        if (!lastShown) {
+            // Never shown before - show immediately
+            console.log('Help shine: Never shown before - showing in 1 second');
+            setTimeout(function() {
+                triggerHelpShine();
+            }, 1000); // Small delay to ensure page is loaded
+        } else {
+            console.log('Help shine: Previously shown, checking timer');
+        }
+    }
+
+    // Manual trigger function for testing/debugging
+    window.triggerHelpShine = triggerHelpShine;
+
+    // Debug functions
+    window.debugHelpShine = function() {
+        console.log('Help Shine Debug Info:');
+        console.log('- Container exists:', !!document.getElementById('help-icon-container'));
+        console.log('- Last shown timestamp:', localStorage.getItem('help_shine_last_shown'));
+        console.log('- Time since last show:', localStorage.getItem('help_shine_last_shown') ?
+            (Date.now() - parseInt(localStorage.getItem('help_shine_last_shown'))) / 1000 + ' seconds' : 'Never');
+    };
+
+    window.resetHelpShine = function() {
+        localStorage.removeItem('help_shine_last_shown');
+        console.log('Help shine localStorage reset');
+    };
+    </script>
+</body>
+</html>

@@ -1,0 +1,53 @@
+# Public dir .htaccess for shared hosting
+DirectoryIndex index.php index.html login.php ping.php
+Options -Indexes
+
+RewriteEngine On
+
+# API routing
+RewriteRule ^api/(.*)$ api.php [L,QSA]
+
+# Keep headers minimal to avoid 500 during setup; app sets CSP via PHP
+# YUNUS ERP HR System - Public Directory Configuration
+DirectoryIndex index.php login.php
+Options -Indexes
+
+# Enable URL rewriting
+RewriteEngine On
+
+# API routing - send all /api requests to api.php
+RewriteRule ^api/(.*)$ api.php [L,QSA]
+
+# Security headers
+<IfModule mod_headers.c>
+    Header always set X-Content-Type-Options nosniff
+    Header always set X-Frame-Options SAMEORIGIN
+    Header always set X-XSS-Protection "1; mode=block"
+</IfModule>
+
+# NOTE: PHP ini directives removed for shared hosting compatibility.
+# Set via cPanel → MultiPHP INI Editor instead.
+
+# Cache static assets
+<IfModule mod_expires.c>
+    ExpiresActive On
+    ExpiresByType text/css "access plus 1 month"
+    ExpiresByType application/javascript "access plus 1 month"
+    ExpiresByType image/png "access plus 1 month"
+    ExpiresByType image/jpg "access plus 1 month"
+    ExpiresByType image/jpeg "access plus 1 month"
+    ExpiresByType image/gif "access plus 1 month"
+    ExpiresByType image/ico "access plus 1 month"
+    ExpiresByType image/icon "access plus 1 month"
+    ExpiresByType text/ico "access plus 1 month"
+    ExpiresByType application/ico "access plus 1 month"
+</IfModule>
+
+# Compress text files
+<IfModule mod_deflate.c>
+    SetOutputFilter DEFLATE
+    SetEnvIfNoCase Request_URI \
+        \.(?:gif|jpe?g|png)$ no-gzip dont-vary
+    SetEnvIfNoCase Request_URI \
+        \.(?:exe|t?gz|zip|bz2|sit|rar)$ no-gzip dont-vary
+</IfModule> 

@@ -1,0 +1,931 @@
+/* ========================================
+   ERP-HR SYSTEM COLOR PALETTE
+   ========================================
+   This is the ONLY authorized stylesheet for custom styling.
+   All colors must conform to accessibility standards.
+   ======================================== */
+
+:root {
+  /* PRIMARY COLOR PALETTE - ONLY THESE COLORS ARE PERMITTED */
+  --primary-blue: #456a95;      /* Primary brand color */
+  --dark-navy: #1c202a;         /* Dark backgrounds, headers */
+  --medium-gray: #323941;       /* Secondary backgrounds, borders */
+  --light-gray: #dbdbdb;        /* Light backgrounds */
+  --pure-white: #fefffe;        /* Text, light backgrounds */
+  
+
+  /* SEMANTIC COLOR MAPPINGS */
+  --success-bg: var(--primary-blue);
+  --success-text: var(--pure-white);
+  --error-bg: var(--dark-navy);
+  --error-text: var(--pure-white);
+  --warning-bg: var(--medium-gray);
+  --warning-text: var(--pure-white);
+  --info-bg: var(--primary-blue);
+  --info-text: var(--pure-white);
+}
+
+/* ========================================
+   BOOTSTRAP COLOR OVERRIDES
+   ========================================
+   Override Bootstrap default colors with approved palette
+   ======================================== */
+
+/* Light theme overrides for navbar */
+.bg-light {
+  background-color: var(--pure-white) !important;
+}
+
+.navbar-light {
+  background-color: var(--pure-white) !important;
+}
+
+.navbar-light .navbar-brand,
+.navbar-light .navbar-nav .nav-link {
+  color: var(--dark-navy) !important;
+}
+
+.navbar-light .navbar-nav .nav-link:hover,
+.navbar-light .navbar-nav .nav-link:focus {
+  color: var(--primary-blue) !important;
+}
+
+.navbar-light .navbar-nav .nav-item.active .nav-link {
+  color: var(--primary-blue) !important;
+  font-weight: bold;
+}
+
+/* Dark theme overrides */
+.bg-dark {
+  background-color: var(--dark-navy) !important;
+}
+
+.navbar-dark {
+  background-color: var(--dark-navy) !important;
+}
+
+/* Text color overrides */
+.text-light {
+  color: var(--pure-white) !important;
+}
+
+.text-dark {
+  color: var(--dark-navy) !important;
+}
+
+.text-muted {
+  color: var(--medium-gray) !important;
+}
+
+/* Button overrides */
+.btn-outline-light {
+  color: var(--pure-white) !important;
+  border-color: var(--pure-white) !important;
+  background-color: transparent !important;
+}
+
+.btn-outline-light:hover,
+.btn-outline-light:focus {
+  background-color: var(--pure-white) !important;
+  color: var(--dark-navy) !important;
+}
+
+.btn-outline-primary {
+  color: var(--primary-blue) !important;
+  border-color: var(--primary-blue) !important;
+  background-color: transparent !important;
+}
+
+.btn-outline-primary:hover,
+.btn-outline-primary:focus {
+  background-color: var(--primary-blue) !important;
+  color: var(--pure-white) !important;
+}
+
+.btn-outline-secondary {
+  color: var(--medium-gray) !important;
+  border-color: var(--medium-gray) !important;
+  background-color: transparent !important;
+}
+
+.btn-outline-secondary:hover,
+.btn-outline-secondary:focus {
+  background-color: var(--medium-gray) !important;
+  color: var(--pure-white) !important;
+}
+
+.btn-outline-danger {
+  color: var(--dark-navy) !important;
+  border-color: var(--dark-navy) !important;
+  background-color: transparent !important;
+}
+
+.btn-outline-danger:hover,
+.btn-outline-danger:focus {
+  background-color: var(--dark-navy) !important;
+  color: var(--pure-white) !important;
+}
+
+/* Dropdown overrides */
+.dropdown-header {
+  color: var(--dark-navy) !important;
+}
+
+.dropdown-item:hover,
+.dropdown-item:focus {
+  background-color: var(--primary-blue) !important;
+  color: var(--pure-white) !important;
+}
+
+/* Shadow overrides */
+.shadow-sm {
+  box-shadow: 0 0.125rem 0.25rem rgba(28, 32, 42, 0.075) !important;
+}
+
+/* ========================================
+   TEXT COLOR UTILITIES
+   ======================================== */
+.text-primary { color: var(--primary-blue) !important; }
+.text-dark { color: var(--dark-navy) !important; }
+.text-medium { color: var(--medium-gray) !important; }
+.text-light { color: var(--pure-white) !important; }
+.text-success { color: var(--primary-blue) !important; }
+.text-warning { color: var(--medium-gray) !important; }
+.text-info { color: var(--primary-blue) !important; }
+.text-secondary { color: var(--medium-gray) !important; }
+.text-muted { color: var(--medium-gray) !important; }
+
+/* ========================================
+   BACKGROUND COLOR UTILITIES
+   ======================================== */
+.bg-primary { background-color: var(--primary-blue) !important; }
+.bg-dark { background-color: var(--dark-navy) !important; }
+.bg-medium { background-color: var(--medium-gray) !important; }
+.bg-light { background-color: var(--pure-white) !important; }
+.bg-success { background-color: var(--primary-blue) !important; }
+.bg-warning { background-color: var(--medium-gray) !important; }
+.bg-info { background-color: var(--primary-blue) !important; }
+.bg-secondary { background-color: var(--medium-gray) !important; }
+
+/* ========================================
+   BORDER COLOR UTILITIES
+   ======================================== */
+.border-primary { border-color: var(--primary-blue) !important; }
+.border-dark { border-color: var(--dark-navy) !important; }
+.border-medium { border-color: var(--medium-gray) !important; }
+.border-light { border-color: var(--pure-white) !important; }
+
+/* ========================================
+   BUTTON STYLES
+   ======================================== */
+.btn-primary {
+  background-color: var(--primary-blue) !important;
+  border-color: var(--primary-blue) !important;
+  color: var(--pure-white) !important;
+}
+
+.btn-primary:hover,
+.btn-primary:focus {
+  background-color: var(--dark-navy) !important;
+  border-color: var(--dark-navy) !important;
+  color: var(--pure-white) !important;
+}
+
+.btn-secondary {
+  background-color: var(--medium-gray) !important;
+  border-color: var(--medium-gray) !important;
+  color: var(--pure-white) !important;
+}
+
+.btn-secondary:hover,
+.btn-secondary:focus {
+  background-color: var(--dark-navy) !important;
+  border-color: var(--dark-navy) !important;
+  color: var(--pure-white) !important;
+}
+
+/* ========================================
+   ACTION BUTTON STYLES
+   ======================================== */
+.btn-outline-primary {
+  color: var(--primary-blue) !important;
+  border-color: var(--primary-blue) !important;
+  background-color: transparent !important;
+}
+
+.btn-outline-primary:hover,
+.btn-outline-primary:focus {
+  background-color: var(--primary-blue) !important;
+  color: var(--pure-white) !important;
+}
+
+.btn-outline-dark {
+  color: var(--dark-navy) !important;
+  border-color: var(--dark-navy) !important;
+  background-color: transparent !important;
+}
+
+.btn-outline-dark:hover,
+.btn-outline-dark:focus {
+  background-color: var(--dark-navy) !important;
+  color: var(--pure-white) !important;
+}
+
+.btn-outline-medium {
+  color: var(--medium-gray) !important;
+  border-color: var(--medium-gray) !important;
+  background-color: transparent !important;
+}
+
+.btn-outline-medium:hover,
+.btn-outline-medium:focus {
+  background-color: var(--medium-gray) !important;
+  color: var(--pure-white) !important;
+}
+
+/* ========================================
+   SOLID BUTTON STYLES FOR BETTER VISIBILITY
+   ======================================== */
+.btn-primary {
+  background-color: var(--primary-blue) !important;
+  border-color: var(--primary-blue) !important;
+  color: var(--pure-white) !important;
+  font-weight: 600 !important;
+  box-shadow: 0 2px 4px rgba(69, 106, 149, 0.3) !important;
+}
+
+.btn-primary:hover,
+.btn-primary:focus {
+  background-color: var(--dark-navy) !important;
+  border-color: var(--dark-navy) !important;
+  color: var(--pure-white) !important;
+  transform: translateY(-1px) !important;
+  box-shadow: 0 4px 8px rgba(28, 32, 42, 0.4) !important;
+}
+
+.btn-dark {
+  background-color: var(--dark-navy) !important;
+  border-color: var(--dark-navy) !important;
+  color: var(--pure-white) !important;
+  font-weight: 600 !important;
+  box-shadow: 0 2px 4px rgba(28, 32, 42, 0.3) !important;
+}
+
+.btn-dark:hover,
+.btn-dark:focus {
+  background-color: var(--medium-gray) !important;
+  border-color: var(--medium-gray) !important;
+  color: var(--pure-white) !important;
+  transform: translateY(-1px) !important;
+  box-shadow: 0 4px 8px rgba(50, 57, 65, 0.4) !important;
+}
+
+/* ========================================
+   LEAVE REQUEST ACTION BUTTONS ENHANCEMENT
+   ======================================== */
+.card-footer .btn {
+  min-width: 120px !important;
+  font-size: 0.95rem !important;
+  letter-spacing: 0.5px !important;
+  transition: all 0.3s ease !important;
+  font-weight: 500 !important;
+  border-radius: 6px !important;
+  box-shadow: 0 2px 4px rgba(28, 32, 42, 0.1) !important;
+}
+
+/* Specific styling for destructive action buttons */
+.card-footer .btn-outline-danger {
+  background-color: rgba(28, 32, 42, 0.05) !important;
+  border-color: var(--dark-navy) !important;
+  color: var(--dark-navy) !important;
+  border-width: 2px !important;
+}
+
+.card-footer .btn-outline-danger:hover,
+.card-footer .btn-outline-danger:focus {
+  background-color: var(--dark-navy) !important;
+  border-color: var(--dark-navy) !important;
+  color: var(--pure-white) !important;
+  transform: translateY(-1px) !important;
+  box-shadow: 0 4px 12px rgba(28, 32, 42, 0.3) !important;
+}
+
+.card-footer .btn-outline-danger:active {
+  transform: translateY(0) !important;
+  box-shadow: 0 2px 4px rgba(28, 32, 42, 0.1) !important;
+}
+
+.card-footer .btn-primary {
+  background: linear-gradient(135deg, var(--primary-blue), #5a7ba8) !important;
+  border: none !important;
+}
+
+.card-footer .btn-primary:hover {
+  background: linear-gradient(135deg, var(--dark-navy), #2a3440) !important;
+}
+
+.card-footer .btn-dark {
+  background: linear-gradient(135deg, var(--dark-navy), #2a3440) !important;
+  border: none !important;
+}
+
+.card-footer .btn-dark:hover {
+  background: linear-gradient(135deg, var(--medium-gray), #4a5560) !important;
+}
+
+/* ========================================
+   BODY BACKGROUND STYLES
+   ======================================== */
+body {
+  background-color: var(--light-gray) !important;
+}
+
+/* ========================================
+   NAVIGATION STYLES
+   ======================================== */
+.navbar-dark .navbar-brand,
+.navbar-dark .navbar-nav .nav-link {
+  color: var(--pure-white) !important;
+}
+
+.navbar-dark .navbar-nav .nav-link:hover,
+.navbar-dark .navbar-nav .nav-link:focus {
+  color: var(--primary-blue) !important;
+}
+
+/* ========================================
+   NAVBAR CUSTOM BUTTON STYLES
+   ======================================== */
+.navbar-btn {
+  color: var(--pure-white) !important;
+  border-color: var(--pure-white) !important;
+  background-color: transparent !important;
+  transition: all 0.3s ease !important;
+}
+
+.navbar-btn:hover,
+.navbar-btn:focus {
+  color: var(--dark-navy) !important;
+  background-color: var(--pure-white) !important;
+  border-color: var(--pure-white) !important;
+}
+
+.navbar-btn:active {
+  transform: translateY(1px) !important;
+}
+
+/* ========================================
+   CARD STYLES
+   ======================================== */
+.card-header {
+  background-color: var(--dark-navy) !important;
+  color: var(--pure-white) !important;
+  border-bottom: 1px solid var(--dark-navy) !important;
+}
+
+.card-footer {
+  background-color: var(--dark-navy) !important;
+  border-top: 1px solid var(--dark-navy) !important;
+}
+
+/* Light variant for card footers when explicitly requested */
+.card-footer.bg-light {
+  background-color: var(--pure-white) !important;
+  border-top: 0 !important;
+}
+
+.card-footer.bg-transparent {
+  background-color: transparent !important;
+  border-top: 0 !important;
+}
+
+/* ========================================
+   TABLE STYLES
+   ======================================== */
+.table thead th {
+  background-color: var(--primary-blue) !important;
+  color: var(--pure-white) !important;
+  border-color: var(--primary-blue) !important;
+}
+
+.table-striped tbody tr:nth-of-type(odd) {
+  background-color: rgba(69, 106, 149, 0.05) !important;
+}
+
+/* ========================================
+   FORM STYLES
+   ======================================== */
+.form-control:focus {
+  border-color: var(--primary-blue) !important;
+  box-shadow: 0 0 0 0.2rem rgba(69, 106, 149, 0.25) !important;
+}
+
+.form-select:focus {
+  border-color: var(--primary-blue) !important;
+  box-shadow: 0 0 0 0.2rem rgba(69, 106, 149, 0.25) !important;
+}
+
+/* ========================================
+   ALERT STYLES
+   ======================================== */
+.alert-primary {
+  background-color: var(--primary-blue) !important;
+  border-color: var(--primary-blue) !important;
+  color: var(--pure-white) !important;
+}
+
+.alert-secondary {
+  background-color: var(--medium-gray) !important;
+  border-color: var(--medium-gray) !important;
+  color: var(--pure-white) !important;
+}
+
+.alert-dark {
+  background-color: var(--dark-navy) !important;
+  border-color: var(--dark-navy) !important;
+  color: var(--pure-white) !important;
+}
+
+/* ========================================
+   BADGE STYLES
+   ======================================== */
+.badge-primary {
+  background-color: var(--primary-blue) !important;
+  color: var(--pure-white) !important;
+}
+
+.badge-secondary {
+  background-color: var(--medium-gray) !important;
+  color: var(--pure-white) !important;
+}
+
+.badge-dark {
+  background-color: var(--dark-navy) !important;
+  color: var(--pure-white) !important;
+}
+
+.badge-warning {
+  background-color: var(--medium-gray) !important;
+  color: var(--pure-white) !important;
+}
+
+/* ========================================
+   PROGRESS BAR STYLES
+   ======================================== */
+.progress-bar {
+  background-color: var(--primary-blue) !important;
+}
+
+/* ========================================
+   PAGINATION STYLES
+   ======================================== */
+.page-item.active .page-link {
+  background-color: var(--primary-blue) !important;
+  border-color: var(--primary-blue) !important;
+  color: var(--pure-white) !important;
+}
+
+.page-link {
+  color: var(--primary-blue) !important;
+}
+
+.page-link:hover {
+  color: var(--dark-navy) !important;
+}
+
+/* ========================================
+   MODAL STYLES
+   ======================================== */
+.modal-header {
+  background-color: var(--dark-navy) !important;
+  color: var(--pure-white) !important;
+  border-bottom: 1px solid var(--dark-navy) !important;
+}
+
+.modal-footer {
+  background-color: var(--medium-gray) !important;
+  border-top: 1px solid var(--medium-gray) !important;
+}
+
+/* ========================================
+   DROPDOWN STYLES
+   ======================================== */
+.dropdown-menu {
+  border: 1px solid var(--medium-gray) !important;
+}
+
+/* ========================================
+   LIST GROUP STYLES
+   ======================================== */
+.list-group-item.active {
+  background-color: var(--primary-blue) !important;
+  border-color: var(--primary-blue) !important;
+  color: var(--pure-white) !important;
+}
+
+/* ========================================
+   BREADCRUMB STYLES
+   ======================================== */
+.breadcrumb-item.active {
+  color: var(--primary-blue) !important;
+}
+
+/* ========================================
+   TOOLTIP STYLES
+   ======================================== */
+.tooltip-inner {
+  background-color: var(--dark-navy) !important;
+  color: var(--pure-white) !important;
+}
+
+.bs-tooltip-top .tooltip-arrow::before {
+  border-top-color: var(--dark-navy) !important;
+}
+
+/* ========================================
+   POPOVER STYLES
+   ======================================== */
+.popover-header {
+  background-color: var(--primary-blue) !important;
+  color: var(--pure-white) !important;
+  border-bottom: 1px solid var(--primary-blue) !important;
+}
+
+/* ========================================
+   LOGOUT BUTTON SPECIFIC STYLES
+   ======================================== */
+.nav-item .btn-outline-danger {
+  display: inline-block !important;
+  visibility: visible !important;
+  opacity: 1 !important;
+  min-width: 80px;
+}
+
+.nav-item .btn-outline-danger .fa-sign-out-alt {
+  margin-right: 4px;
+}
+
+/* Ensure logout button is always visible on all screen sizes */
+@media (max-width: 575.98px) {
+  .nav-item .btn-outline-danger span {
+    display: inline !important;
+  }
+}
+
+/* Force logout button visibility */
+.nav-item .btn-outline-danger,
+.nav-item .btn-outline-danger span {
+  display: inline-block !important;
+  visibility: visible !important;
+}
+
+/* ========================================
+   CUSTOM UTILITY CLASSES
+   ======================================== */
+.shadow-primary {
+  box-shadow: 0 0.125rem 0.25rem rgba(69, 106, 149, 0.075) !important;
+}
+
+.shadow-medium {
+  box-shadow: 0 0.125rem 0.25rem rgba(50, 57, 65, 0.075) !important;
+}
+
+.shadow-dark {
+  box-shadow: 0 0.125rem 0.25rem rgba(28, 32, 42, 0.075) !important;
+}
+
+/* ========================================
+   GRID UTILITY CLASSES
+   ======================================== */
+.grid-auto-fit {
+  display: grid !important;
+  gap: 1rem !important;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)) !important;
+}
+
+/* ========================================
+   MODAL UTILITY CLASSES
+   ======================================== */
+.modal-overlay {
+  position: fixed !important;
+  top: 0 !important;
+  left: 0 !important;
+  width: 100% !important;
+  height: 100% !important;
+  background-color: rgba(28, 32, 42, 0.5) !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  z-index: 1000 !important;
+}
+
+.modal-content {
+  background-color: var(--pure-white) !important;
+  padding: 1rem !important;
+  border-radius: 0.375rem !important;
+  box-shadow: 0 0.5rem 1rem rgba(28, 32, 42, 0.15) !important;
+  max-width: 600px !important;
+  margin: 1rem !important;
+}
+
+/* ========================================
+   ACCESSIBILITY ENHANCEMENTS
+   ======================================== */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* ========================================
+   PRINT STYLES
+   ======================================== */
+@media print {
+  .bg-primary,
+  .bg-dark,
+  .bg-medium {
+    background-color: var(--pure-white) !important;
+    color: var(--dark-navy) !important;
+  }
+  
+  .text-light {
+    color: var(--dark-navy) !important;
+  }
+}
+
+/* ========================================
+   WIDTH UTILITY CLASSES
+   ======================================== */
+.w-60 { width: 60px !important; }
+.w-120 { width: 120px !important; }
+.w-140 { width: 140px !important; }
+.w-200 { width: 200px !important; }
+.max-width-200 { max-width: 200px !important; }
+
+/* ========================================
+   ASSETS SPECIFIC STYLES
+   ======================================== */
+.asset-item {
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.asset-item:hover {
+  transform: translateY(-3px) scale(1.02);
+}
+
+.asset-status {
+  font-weight: 600;
+  padding: 0.25rem 0.5rem;
+  border-radius: 0.375rem;
+}
+
+.asset-status.active {
+  background-color: var(--primary-blue);
+  color: var(--pure-white);
+}
+
+.asset-status.returned {
+  background-color: var(--medium-gray);
+  color: var(--pure-white);
+}
+
+.search-container {
+  background-color: var(--pure-white);
+  border: 1px solid var(--medium-gray);
+}
+
+.search-container input:focus {
+  border-color: var(--primary-blue);
+  box-shadow: 0 0 0 0.2rem rgba(69, 106, 149, 0.25);
+}
+
+.filter-btn {
+  transition: all 0.3s ease;
+}
+
+.filter-btn:hover {
+  opacity: 0.8;
+  transform: translateY(-1px);
+}
+
+.filter-btn:active {
+  transform: translateY(0);
+}
+
+.zimmet-row {
+  transition: all 0.3s ease;
+}
+
+.zimmet-row:hover {
+  box-shadow: 0 0.125rem 0.25rem rgba(28, 32, 42, 0.1);
+}
+
+/* ========================================
+   ANIMATION KEYFRAMES
+   ======================================== */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.fade-in-up {
+  animation: fadeInUp 0.3s ease-out;
+}
+
+/* ========================================
+   SKIP LINKS STYLES
+   ======================================== */
+.skip-links {
+  position: absolute;
+  top: -40px;
+  left: 6px;
+  z-index: 1000;
+}
+
+.skip-links a {
+  position: absolute;
+  top: 0;
+  left: 0;
+  transform: translateY(-100%);
+  transition: transform 0.3s ease;
+}
+
+.skip-links a:focus {
+  transform: translateY(0);
+}
+
+/* ========================================
+   HELP ICON SHINE ANIMATION
+   ======================================== */
+
+/* Shine effect styling */
+.help-icon-shine {
+  background: rgba(255, 193, 7, 0.2) !important;
+  border-radius: 4px !important;
+  box-shadow: 0 0 10px rgba(255, 193, 7, 0.5) !important;
+}
+
+@keyframes help-shine {
+  0% {
+    transform: scale(1);
+    filter: drop-shadow(0 0 0 rgba(255, 193, 7, 0)) brightness(1);
+  }
+  10% {
+    transform: scale(1.1);
+    filter: drop-shadow(0 0 8px rgba(255, 193, 7, 0.3)) drop-shadow(0 0 16px rgba(255, 193, 7, 0.2)) brightness(1.2);
+  }
+  25% {
+    transform: scale(1.15);
+    filter: drop-shadow(0 0 12px rgba(255, 193, 7, 0.5)) drop-shadow(0 0 24px rgba(255, 193, 7, 0.3)) drop-shadow(0 0 36px rgba(255, 193, 7, 0.1)) brightness(1.3);
+  }
+  50% {
+    transform: scale(1.2);
+    filter: drop-shadow(0 0 16px rgba(255, 193, 7, 0.7)) drop-shadow(0 0 32px rgba(255, 193, 7, 0.4)) drop-shadow(0 0 48px rgba(255, 193, 7, 0.2)) brightness(1.4);
+  }
+  75% {
+    transform: scale(1.15);
+    filter: drop-shadow(0 0 12px rgba(255, 193, 7, 0.5)) drop-shadow(0 0 24px rgba(255, 193, 7, 0.3)) drop-shadow(0 0 36px rgba(255, 193, 7, 0.1)) brightness(1.2);
+  }
+  90% {
+    transform: scale(1.1);
+    filter: drop-shadow(0 0 8px rgba(255, 193, 7, 0.3)) drop-shadow(0 0 16px rgba(255, 193, 7, 0.2)) brightness(1.1);
+  }
+  100% {
+    transform: scale(1);
+    filter: drop-shadow(0 0 0 rgba(255, 193, 7, 0)) brightness(1);
+  }
+}
+
+.help-icon-shine .fa-question-circle {
+  animation: help-shine 4s ease-in-out 1 !important;
+  animation-fill-mode: forwards !important;
+  color: #ffc107 !important; /* Bright yellow for visibility */
+}
+
+/* Also support direct application to container */
+.help-icon-shine .fa-question-circle,
+.help-icon-shine > a > .fa-question-circle {
+  animation: help-shine 4s ease-in-out 1 !important;
+  animation-fill-mode: forwards !important;
+  color: #ffc107 !important; /* Bright yellow for visibility */
+}
+
+/* Sun-like rays effect */
+@keyframes sun-rays {
+  0% {
+    opacity: 0;
+  }
+  20% {
+    opacity: 0.8;
+  }
+  40% {
+    opacity: 0.6;
+  }
+  60% {
+    opacity: 0.4;
+  }
+  80% {
+    opacity: 0.2;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+
+.help-icon-shine::before {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 40px;
+  height: 40px;
+  transform: translate(-50%, -50%);
+  background: radial-gradient(circle, rgba(255, 193, 7, 0.3) 0%, rgba(255, 193, 7, 0.1) 50%, transparent 70%);
+  border-radius: 50%;
+  animation: sun-rays 4s ease-in-out 1;
+  pointer-events: none;
+  z-index: -1;
+}
+
+.help-icon-shine::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 60px;
+  height: 60px;
+  transform: translate(-50%, -50%);
+  background:
+    linear-gradient(45deg, transparent 40%, rgba(255, 193, 7, 0.2) 41%, rgba(255, 193, 7, 0.2) 43%, transparent 44%),
+    linear-gradient(135deg, transparent 40%, rgba(255, 193, 7, 0.2) 41%, rgba(255, 193, 7, 0.2) 43%, transparent 44%),
+    linear-gradient(225deg, transparent 40%, rgba(255, 193, 7, 0.2) 41%, rgba(255, 193, 7, 0.2) 43%, transparent 44%),
+    linear-gradient(315deg, transparent 40%, rgba(255, 193, 7, 0.2) 41%, rgba(255, 193, 7, 0.2) 43%, transparent 44%);
+  animation: sun-rays 4s ease-in-out 1;
+  pointer-events: none;
+  z-index: -1;
+}
+
+/* ========================================
+   EDITING MODE GRID BACKGROUND
+   ======================================== */
+.edit-mode-grid {
+  background-image: 
+    linear-gradient(rgba(69, 106, 149, 0.15) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(69, 106, 149, 0.15) 1px, transparent 1px) !important;
+  background-size: 20px 20px !important;
+  background-position: 0 0 !important;
+  position: relative !important;
+  min-height: 100px !important;
+}
+
+.edit-mode-grid::before {
+  content: '' !important;
+  position: absolute !important;
+  top: 0 !important;
+  left: 0 !important;
+  right: 0 !important;
+  bottom: 0 !important;
+  background: linear-gradient(45deg, transparent 49%, rgba(69, 106, 149, 0.08) 50%, transparent 51%) !important;
+  background-size: 40px 40px !important;
+  pointer-events: none !important;
+  z-index: 0 !important;
+}
+
+.edit-mode-grid > * {
+  position: relative !important;
+  z-index: 1 !important;
+}
+
+/* Body-level editing mode grid */
+body.edit-mode-grid {
+  background-image: 
+    linear-gradient(rgba(69, 106, 149, 0.12) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(69, 106, 149, 0.12) 1px, transparent 1px) !important;
+  background-size: 25px 25px !important;
+  background-position: 0 0 !important;
+  background-attachment: fixed !important;
+}
+
+body.edit-mode-grid::before {
+  content: '' !important;
+  position: fixed !important;
+  top: 0 !important;
+  left: 0 !important;
+  right: 0 !important;
+  bottom: 0 !important;
+  background: linear-gradient(45deg, transparent 49%, rgba(69, 106, 149, 0.06) 50%, transparent 51%) !important;
+  background-size: 50px 50px !important;
+  pointer-events: none !important;
+  z-index: -1 !important;
+}
